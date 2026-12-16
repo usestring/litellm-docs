@@ -110,7 +110,7 @@ const DISPLAY_NAMES = dict(Object.entries({
   strands_decider: 'Strands Decider', streamlake: 'StreamLake', synthetic: 'Synthetic', tavily: 'Tavily',
   tencent: 'Tencent TokenHub', tensormesh: 'Tensormesh', 'text-completion-codestral': 'Text Completion Codestral',
   'text-completion-openai': 'Text Completion OpenAI', tinyfish: 'TinyFish', together_ai: 'Together AI',
-  topaz: 'Topaz', transcribe: 'Transcribe', triton: 'Triton', typesafe: 'TypeSafe', v0: 'V0', valkey: 'Valkey',
+  topaz: 'Topaz', transcribe: 'Transcribe', triton: 'Triton', typesafe: 'TypeSafe', usestring: 'String', v0: 'V0', valkey: 'Valkey',
   venice: 'Venice.ai', vercel_ai_gateway: 'Vercel AI Gateway', vertex_ai: 'Google - Vertex AI', vllm: 'VLLM',
   volcengine: 'Volcengine', voyage: 'VoyageAI by MongoDB', wally: 'Wally', wandb: 'WandB Inference',
   watsonx: 'IBM - Watsonx.ai', watsonx_text: 'Watsonx Text', webiq: 'Microsoft Web IQ', xai: 'xAI',
